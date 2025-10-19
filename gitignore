@@ -1,0 +1,15 @@
+# Binários C
+*.o
+*.obj
+*.exe
+a.out
+batalha
+/build/
+/dist/
+
+# SO / Editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
